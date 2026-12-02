@@ -1,18 +1,41 @@
-# Luan Wendling
+<p align="center">
+  <img src="./assets/banner.png" alt="Montanhas sob neblina ao amanhecer, em uma paisagem inspirada em Petrópolis" width="100%">
+</p>
 
-**Desenvolvedor Full Stack · Petrópolis, RJ**
+<h1 align="center">Luan Wendling</h1>
 
-Tenho mais de 3 anos de experiência com aplicações web, APIs REST e integrações entre sistemas. Já desenvolvi fluxos de contratação e pagamento e automatizei a extração de dados de documentos.
+<p align="center">
+  <strong>Desenvolvedor Full Stack</strong> · Petrópolis, RJ, Brasil
+</p>
 
-Em uma dessas automações, usei IA para extrair dados de propostas em PDF e gerar apresentações comparativas. Segundo a equipe que usava a ferramenta, o tempo de preparo passou de até dois dias para minutos.
+<p align="center">
+  <a href="https://www.linkedin.com/in/luan-wendling-8617021b6/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Perfil de Luan Wendling no LinkedIn">
+  </a>
+</p>
+
+## Sobre mim
+
+Desenvolvedor Full Stack com mais de 3 anos de experiência em desenvolvimento de software. Atuação com Node.js e C#/.NET na construção de APIs REST e na integração entre sistemas. Experiência em automação de processos e processamento inteligente de documentos (IDP) com IA generativa. Conhecimentos em Python e SQL.
+
+Também estudo **segurança de aplicações (AppSec)**, com foco em autenticação, controle de acesso e proteção de APIs.
 
 ## Tecnologias
 
-- **Back-end** · C#, .NET, ASP.NET Core e Node.js
-- **Front-end** · Vue.js, React e JavaScript
-- **Banco de dados** · SQL, MySQL, Entity Framework Core e Sequelize
-- **Ferramentas** · Git, Docker e GitHub Actions
+<p align="center">
+  <strong>Back-end</strong><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,python,flask&amp;theme=dark" alt="C#, .NET, Node.js, Python e Flask" width="288"><br>
+  C# · ASP.NET Core · Node.js · Python · Flask
+</p>
 
-Também estudo segurança de aplicações (AppSec), com interesse em autenticação, autorização e proteção de APIs.
+<p align="center">
+  <strong>Front-end</strong><br>
+  <img src="https://skillicons.dev/icons?i=vue,react,js,html,css&amp;theme=dark" alt="Vue.js, React, JavaScript, HTML e CSS" width="288"><br>
+  Vue.js · React · JavaScript · HTML · CSS
+</p>
 
-[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/luan-wendling-8617021b6/)
+<p align="center">
+  <strong>Dados e ferramentas</strong><br>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,docker,git,githubactions&amp;theme=dark" alt="MySQL, Redis, Docker, Git e GitHub Actions" width="288"><br>
+  MySQL · Redis · Docker · Git · GitHub Actions
+</p>
